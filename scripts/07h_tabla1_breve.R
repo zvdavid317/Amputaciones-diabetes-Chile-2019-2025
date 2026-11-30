@@ -32,7 +32,7 @@ t1 <- data.table(
           "CIE-10 E10–E14 en cualquiera de los 35 diagnósticos del egreso",
           "CIE-9-MC 84.13–84.19 (de la desarticulación de tobillo a la abdominopélvica) en cualquiera de los 30 procedimientos; se informa el nivel 84.13–84.14",
           "",
-          "CIE-9-MC 39.50 (angioplastia no coronaria), 39.90 y 00.55 (stent periférico), 39.25 y 39.29 (bypass), 38.18 (endarterectomía) o 38.08 (incisión de arterias de extremidad inferior); con marcador de diálisis y sin EAEI cuenta como sin revascularización",
+          "CIE-9-MC 39.50 (angioplastia no coronaria), 39.90 y 00.55 (stent periférico), 39.25 y 39.29 (bypass), 38.18 (endarterectomía) o 38.08 (incisión de arterias de extremidad inferior, sobre todo embolectomía o trombectomía); con marcador de diálisis y sin EAEI cuenta como sin revascularización",
           "CIE-10 N18.0, N18.5, N18.6, Z99.2, Z49 o T82.4–T82.5, o CIE-9-MC 39.27, 39.42, 39.43, 39.49 o 39.95",
           "Arteriografía con contraste no especificada (CIE-9-MC 88.40), aortografía (88.42) o de extremidad inferior (88.48), o ecografía Doppler vascular periférica (88.77)",
           "Ingresos desde el 1-1-2022: egresos del mismo paciente (identificador 2021–2025) en cualquier hospital GRD con alta en los 365 días antes del ingreso, con revascularización o estudio vascular",
