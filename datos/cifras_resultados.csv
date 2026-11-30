@@ -1,0 +1,111 @@
+﻿seccion;cifra;texto;valores_exactos
+Objetivo 1;n: Universo;18.403;18403
+Objetivo 1;n: 15 años o más;18.402;18402
+Objetivo 1;n: 15 años o más y sexo conocido;18.399;18399
+Objetivo 1;Tasa cruda 2019 por 100.000 beneficiarios ≥ 15;17,7 (IC 95% 17,0–18,5);"17.7187946558983; 16.9740557964701; 18.4877978533345"
+Objetivo 1;Tasa estandarizada 2019 por 100.000;17,7 (IC 95% 17,0–18,5);"17.7190954921922; 16.9743439883102; 18.488111746051"
+Objetivo 1;Tasa cruda 2025 por 100.000 beneficiarios ≥ 15;23,0 (IC 95% 22,3–23,8);"23.0424057166419; 22.2623966976551; 23.8427679287605"
+Objetivo 1;Tasa estandarizada 2025 por 100.000;21,7 (IC 95% 21,0–22,5);"21.7288419028101; 20.991174446132; 22.4878129240215"
+Objetivo 1;Tasa cruda 2019–2025 por 100.000 beneficiarios ≥ 15;20,2 (IC 95% 19,9–20,5);"20.1655914828828; 19.8752730645061; 20.4590894968655"
+Objetivo 1;Tasa estandarizada 2019–2025 por 100.000;19,5 (IC 95% 19,3–19,8);"19.5330709526885; 19.2516111280381; 19.817775698351"
+Objetivo 1;Razón de tasas ajustada 2020 frente a 2019;0,97 (IC 95% 0,90–1,05);"0.972863300297992; 0.900682319034854; 1.05082888945894"
+Objetivo 1;Razón de tasas ajustada 2021 frente a 2019;1,01 (IC 95% 0,94–1,10);"1.01473515470503; 0.940229726465474; 1.09514452182346"
+Objetivo 1;Razón de tasas ajustada 2022 frente a 2019;1,16 (IC 95% 1,08–1,26);"1.16485229687363; 1.081160172095; 1.25502299155405"
+Objetivo 1;Razón de tasas ajustada 2023 frente a 2019;1,16 (IC 95% 1,07–1,24);"1.15513053392642; 1.07259985403129; 1.24401149729246"
+Objetivo 1;Razón de tasas ajustada 2024 frente a 2019;1,22 (IC 95% 1,14–1,32);"1.22377890147218; 1.13737628388379; 1.31674523278654"
+Objetivo 1;Razón de tasas ajustada 2025 frente a 2019;1,25 (IC 95% 1,16–1,35);"1.25237517780837; 1.16463561051534; 1.34672473675825"
+Objetivo 1;Theta del modelo binomial negativo;145,9;145.909360028897
+Objetivo 1;Chi² de Pearson / gl;1,38;1.37837174376535
+Objetivo 1;Servicios en que sube la tasa estandarizada (de 29);22;22
+Objetivo 1;Por Servicio, Tasa estandarizada 2019: mínimo;3,3;3.29658144848414
+Objetivo 1;Por Servicio, Tasa estandarizada 2019: máximo;32,1;32.1366191064378
+Objetivo 1;Por Servicio, Tasa estandarizada 2025: mínimo;7,6;7.57398876155587
+Objetivo 1;Por Servicio, Tasa estandarizada 2025: máximo;34,8;34.8409452916913
+Objetivo 2;revasc2, 2019–2025 (%);6,4 (IC 95% 6,1–6,8);"6.40113025050264; 6.05167854300811; 6.76443401417154"
+Objetivo 2;revasc2: rango por año (%);5,7–7,3;"5.68773234200744; 7.31189320388349"
+Objetivo 2;Revascularización, EAEI sí / infección sí (%);6,3 (IC 95% 5,5–7,1);"6.26108998732573; 5.52505807196864; 7.06269143710873"
+Objetivo 2;Revascularización, EAEI sí / infección no (%);6,4 (IC 95% 6,0–6,9);"6.43083980239943; 5.98609990335771; 6.89811182033904"
+Objetivo 2;Revascularización, EAEI no / infección sí (%);2,8 (IC 95% 1,8–4,0);"2.76008492569002; 1.81072833495193; 4.01813932432508"
+Objetivo 2;Revascularización, EAEI no / infección no (%);8,1 (IC 95% 7,0–9,3);"8.07339449541285; 6.96382433923361; 9.29714624937644"
+Objetivo 2;Capacidad: Hospitales < 10;18;18
+Objetivo 2;Capacidad: Hospitales ≥ 10;47;47
+Objetivo 2;Capacidad: Cambian de grupo frente a la B1 (de < 10 a ≥ 10);0;0
+Objetivo 2;Capacidad: Cambian de grupo frente a la B1 (de ≥ 10 a < 10);0;0
+Objetivo 2;Revascularización en amputados, capacidad < 10 (%);0,2 (IC 95% 0,1–0,4);"0.192901234567901; 0.0626632424625199; 0.449588314517661"
+Objetivo 2;Hospitales con amputaciones, capacidad < 10;16;16
+Objetivo 2;Revascularización en amputados, capacidad ≥ 10 (%);7,4 (IC 95% 7,0–7,8);"7.41888558598444; 7.01507810629482; 7.83844061222639"
+Objetivo 2;Hospitales con amputaciones, capacidad ≥ 10;45;45
+Objetivo 2;12 meses previos, prev_revasc, 2022–2025 (%);11,6 (IC 95% 11,0–12,2);"11.622173099813; 11.0482787626544; 12.2151358068174"
+Objetivo 2;12 meses previos, prev_revasc, capacidad < 10 (%);2,7 (IC 95% 2,0–3,6);"2.68336314847943; 1.963846437742; 3.57420836135444"
+Objetivo 2;12 meses previos, prev_revasc, capacidad ≥ 10 (%);13,1 (IC 95% 12,5–13,8);"13.1085770946951; 12.4556575128859; 13.7828793078562"
+Objetivo 2;12 meses previos, prev_o_episodio_revasc, 2022–2025 (%);16,7 (IC 95% 16,1–17,4);"16.7403502805645; 16.0696973798835; 17.4275061475341"
+Objetivo 2;12 meses previos, prev_o_episodio_revasc, capacidad < 10 (%);2,9 (IC 95% 2,2–3,8);"2.92188431723315; 2.16927467246164; 3.84463973100684"
+Objetivo 2;12 meses previos, prev_o_episodio_revasc, capacidad ≥ 10 (%);19,0 (IC 95% 18,3–19,8);"19.0381755081805; 18.2760042012935; 19.8182678760796"
+Objetivo 2;Amputaciones con ingreso desde el 1-1-2022;11.762;11762
+Objetivo 2;OR de revascularización, capacidad ≥ 10 frente a < 10;39,05 (IC 95% 14,17–107,65);"39.0522437977066; 14.1671949386011; 107.648532560257"
+Objetivo 2;MOR con capacidad;2,13 (IC 95% 1,78–2,75);"2.12922079777591; 1.7791996217773; 2.74561864931285"
+Objetivo 2;MOR sin capacidad;3,82 (IC 95% 2,84–5,85);"3.82357507254924; 2.84458830443031; 5.85035954084555"
+Objetivo 2;Varianza entre hospitales explicada por la capacidad (%);68,2;68.2469553590181
+Objetivo 2;Hospitales sin revascularización en amputados (de 61);15;15
+Objetivo 2;Revascularización global (%);6,4;6.40113025050264
+Perfil;Hombres, 2019: n (%);1.523 (71,5%);"1523; 71.5023474178404"
+Perfil;Ingreso por urgencia, 2019: n (%);2.013 (94,5%);"2013; 94.5070422535211"
+Perfil;Fallecidos en el hospital, 2019: n (%);189 (8,9%);"189; 8.87323943661972"
+Perfil;Alta a hospitalización domiciliaria, 2019: n (%);81 (3,8%);"81; 3.80281690140845"
+Perfil;EAEI registrada, 2019: n (%);1.775 (83,3%);"1775; 83.3333333333333"
+Perfil;Infección registrada, 2019: n (%);397 (18,6%);"397; 18.6384976525822"
+Perfil;Nivel más proximal 84.13 o 84.14, 2019: n (%);124 (5,8%);"124; 5.82159624413146"
+Perfil;Hombres, 2025: n (%);2.452 (74,4%);"2452; 74.3932038834951"
+Perfil;Ingreso por urgencia, 2025: n (%);3.167 (96,1%);"3167; 96.0861650485437"
+Perfil;Fallecidos en el hospital, 2025: n (%);176 (5,3%);"176; 5.33980582524272"
+Perfil;Alta a hospitalización domiciliaria, 2025: n (%);345 (10,5%);"345; 10.4672330097087"
+Perfil;EAEI registrada, 2025: n (%);2.754 (83,6%);"2754; 83.5558252427184"
+Perfil;Infección registrada, 2025: n (%);1.137 (34,5%);"1137; 34.496359223301"
+Perfil;Nivel más proximal 84.13 o 84.14, 2025: n (%);168 (5,1%);"168; 5.09708737864078"
+Perfil;Hombres, 2019–2025: n (%);13.401 (72,8%);"13401; 72.8196489702766"
+Perfil;Ingreso por urgencia, 2019–2025: n (%);17.520 (95,2%);"17520; 95.2018692604467"
+Perfil;Fallecidos en el hospital, 2019–2025: n (%);1.373 (7,5%);"1373; 7.46074009672336"
+Perfil;Alta a hospitalización domiciliaria, 2019–2025: n (%);1.494 (8,1%);"1494; 8.11824159104494"
+Perfil;EAEI registrada, 2019–2025: n (%);15.281 (83,0%);"15281; 83.0353746671738"
+Perfil;Infección registrada, 2019–2025: n (%);4.887 (26,6%);"4887; 26.5554529152856"
+Perfil;Nivel más proximal 84.13 o 84.14, 2019–2025: n (%);1.102 (6,0%);"1102; 5.98815410530892"
+Perfil;Estadía mediana (RIC), 2019, días;16 (9–30);"16; 9; 30"
+Perfil;Estadía mediana (RIC), 2025, días;15 (8–28);"15; 8; 28"
+Perfil;Estadía mediana (RIC), 2019–2025, días;15 (8–28);"15; 8; 28"
+Otras cifras;Episodios repetidos de una misma persona en el mismo año: rango (%);5,5–7,5;"5.50807217473884; 7.46359223300971"
+Otras cifras;Cobertura REM BS, Nacional 2019 (%);97,5;97.5235849056604
+Otras cifras;Cobertura REM BS, Nacional 2025 (%);96,8;96.7706218859568
+Otras cifras;Cobertura REM BS, Por Servicio 2019: mínimo (%);80,0;80
+Otras cifras;Cobertura REM BS, Por Servicio 2019: máximo (%);100,0;100
+Otras cifras;Cobertura REM BS, Por Servicio 2025: mínimo (%);76,9;76.9230769230769
+Otras cifras;Cobertura REM BS, Por Servicio 2025: máximo (%);100,0;100
+Objetivo 2 (B2b);Estudio vascular sin revascularización, 2019–2025 (%);18,4 (IC 95% 17,9–19,0);"18.4426452208879; 17.8846131069293; 19.0106665438998"
+Objetivo 2 (B2b);Estudio vascular sin revascularización: rango por año (%);16,4–19,9;"16.4138349514563; 19.8513011152416"
+Objetivo 2 (B2b);Estudio vascular sin revascularización, EAEI sí / infección sí (%);17,0 (IC 95% 15,8–18,2);"16.9835234474018; 15.8239173111647; 18.1922489742655"
+Objetivo 2 (B2b);Estudio vascular sin revascularización, EAEI sí / infección no (%);18,3 (IC 95% 17,6–19,0);"18.2956951305575; 17.5877644630641; 19.0199459138284"
+Objetivo 2 (B2b);Estudio vascular sin revascularización, EAEI no / infección sí (%);17,7 (IC 95% 15,3–20,3);"17.7282377919321; 15.3402572727499; 20.3198713415378"
+Objetivo 2 (B2b);Estudio vascular sin revascularización, EAEI no / infección no (%);22,2 (IC 95% 20,4–24,0);"22.1559633027523; 20.4280529538748; 23.9590403855899"
+Objetivo 2 (B2b);Estudio vascular sin revascularización, capacidad < 10 (%);21,6 (IC 95% 20,0–23,2);"21.6049382716049; 20.0340671614399; 23.2402048809753"
+Objetivo 2 (B2b);Estudio vascular sin revascularización, capacidad ≥ 10 (%);17,9 (IC 95% 17,3–18,5);"17.924229966479; 17.3291536338554; 18.5311307841581"
+Objetivo 2 (B2b);Ninguno de los dos, 2019–2025 (%);75,2 (IC 95% 74,5–75,8);"75.1562245286095; 74.5252602363206; 75.7792310248422"
+Objetivo 2 (B2b);Ninguno de los dos: rango por año (%);74,5–76,3;"74.4609665427509; 76.2742718446602"
+Objetivo 2 (B2b);Ninguno de los dos, EAEI sí / infección sí (%);76,8 (IC 95% 75,4–78,1);"76.7553865652725; 75.4050923726956; 78.0659379510498"
+Objetivo 2 (B2b);Ninguno de los dos, EAEI sí / infección no (%);75,3 (IC 95% 74,5–76,1);"75.273465067043; 74.4684419290728; 76.0654893755671"
+Objetivo 2 (B2b);Ninguno de los dos, EAEI no / infección sí (%);79,5 (IC 95% 76,8–82,0);"79.5116772823779; 76.790686837958; 82.046706160699"
+Objetivo 2 (B2b);Ninguno de los dos, EAEI no / infección no (%);69,8 (IC 95% 67,8–71,7);"69.7706422018349; 67.7942191467758; 71.693779524705"
+Objetivo 2 (B2b);Ninguno de los dos, capacidad < 10 (%);78,2 (IC 95% 76,6–79,8);"78.2021604938272; 76.5620216189262; 79.7783445543369"
+Objetivo 2 (B2b);Ninguno de los dos, capacidad ≥ 10 (%);74,7 (IC 95% 74,0–75,3);"74.6568844475365; 73.9712188537861; 75.3334679201408"
+Objetivo 2 (B2b);12 meses previos, Revascularización previa o en el episodio, 2022–2025 (%);16,7 (IC 95% 16,1–17,4);"16.7403502805645; 16.0696973798835; 17.4275061475341"
+Objetivo 2 (B2b);12 meses previos, Revascularización previa o en el episodio, capacidad < 10 (%);2,9 (IC 95% 2,2–3,8);"2.92188431723315; 2.16927467246164; 3.84463973100684"
+Objetivo 2 (B2b);12 meses previos, Revascularización previa o en el episodio, capacidad ≥ 10 (%);19,0 (IC 95% 18,3–19,8);"19.0381755081805; 18.2760042012935; 19.8182678760796"
+Objetivo 2 (B2b);12 meses previos, Estudio vascular (sin revascularización) previo o en el episodio, 2022–2025 (%);26,2 (IC 95% 25,4–27,0);"26.1945247406904; 25.4016268066796; 26.9992199279658"
+Objetivo 2 (B2b);12 meses previos, Estudio vascular (sin revascularización) previo o en el episodio, capacidad < 10 (%);33,6 (IC 95% 31,4–35,9);"33.6314847942755; 31.370781012535; 35.9496209526741"
+Objetivo 2 (B2b);12 meses previos, Estudio vascular (sin revascularización) previo o en el episodio, capacidad ≥ 10 (%);25,0 (IC 95% 24,1–25,8);"24.9578582052553; 24.1155967749583; 25.8146029415192"
+Objetivo 2 (B2b);12 meses previos, Ninguno de los dos, previo o en el episodio, 2022–2025 (%);57,1 (IC 95% 56,2–58,0);"57.0651249787451; 56.1646804835027; 57.9620709593609"
+Objetivo 2 (B2b);12 meses previos, Ninguno de los dos, previo o en el episodio, capacidad < 10 (%);63,4 (IC 95% 61,1–65,8);"63.4466308884913; 61.0899913596665; 65.7561052324365"
+Objetivo 2 (B2b);12 meses previos, Ninguno de los dos, previo o en el episodio, capacidad ≥ 10 (%);56,0 (IC 95% 55,0–57,0);"56.0039662865642; 55.0286081669889; 56.9758553869905"
+Objetivo 2 (B2b);12 meses previos, Algún procedimiento vascular previo o en el episodio, 2022–2025 (%);42,9 (IC 95% 42,0–43,8);"42.9348750212549; 42.0379290406391; 43.8353195164973"
+Objetivo 2 (B2b);12 meses previos, Algún procedimiento vascular previo o en el episodio, capacidad < 10 (%);36,6 (IC 95% 34,2–38,9);"36.5533691115087; 34.2438947675635; 38.9100086403335"
+Objetivo 2 (B2b);12 meses previos, Algún procedimiento vascular previo o en el episodio, capacidad ≥ 10 (%);44,0 (IC 95% 43,0–45,0);"43.9960337134358; 43.0241446130095; 44.9713918330111"
+Objetivo 2 (B2b);Episodios que cambian de categoría frente a la B2;215;215
+Objetivo 2 (B2b);Amputaciones 2022–2025 que dejan de tener algún procedimiento vascular;206;206

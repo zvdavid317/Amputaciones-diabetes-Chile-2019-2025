@@ -1,0 +1,11 @@
+# Archivos originales y carpetas de trabajo (no se publican)
+originales/
+trabajo/
+*.zip
+*.rar
+*.rds
+GRD_PUBLICO_*
+SERIE_REM_*
+Base_Beneficiarios_*
+.Rhistory
+.RData
