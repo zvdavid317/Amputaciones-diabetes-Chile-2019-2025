@@ -48,7 +48,7 @@ bash scripts/ejecutar_todo.sh <carpeta_originales> <carpeta_trabajo>
 | Fase 1: bases | `01_ejecutar.sh` → `01_construir_bases.R` | Base de episodios con amputación, egresos agregados por hospital, REM BS por establecimiento y flujo de selección |
 | B1: diagnóstico y denominador | `06_ejecutar_B1.sh` → `06a`, `06b`, `06d`, `06_diagnostico_revision.R`, `06c` | Capacidad vascular por hospital, denominador FONASA por Servicio, sexo y quinquenio, y diagnóstico de los registros |
 | B2: análisis | `07_ejecutar_B2.sh` → `07a` a `07f` | Objetivo 1 (`07b`), objetivo 2 (`07c`), Tablas 2–3 y Figuras 1–3 (`07d`), Tabla 1 (`07f`), respaldo y cifras (`07e`) |
-| B2b: estudio vascular | `07g_ejecutar_grd.sh` → `07g1`, `07g2` | Estudio vascular con la definición final (88.40, 88.42, 88.48, 88.77); Tablas 1 y 3, Figuras 2–3 y respaldo finales |
+| B2b: estudio vascular | `07g_ejecutar_grd.sh` → `07g1`, `07g2`; `07h_tabla1_breve.R` | Estudio vascular con la definición final (88.40, 88.42, 88.48, 88.77); Tabla 3, Figuras 2–3 y respaldo finales; Tabla 1 final abreviada (`07h`) |
 
 Las salidas finales quedan en `<carpeta_trabajo>/resultados`:
 - `Tabla1.docx`, `Tabla2.docx` y `Tabla3.docx`;
